@@ -25,15 +25,15 @@ public class MainActivity extends AppCompatActivity {
         int num = (int) (Math.random() * 3);
         if (num == 2){
             image.setImageResource(R.drawable.image3);
-            image.setImageResource(R.drawable.i3);
+            image2.setImageResource(R.drawable.i3);
         }
         else if (num == 1){
             image.setImageResource(R.drawable.image2);
-            image.setImageResource(R.drawable.i2);
+            image2.setImageResource(R.drawable.i2);
         }
         else{
             image.setImageResource(R.drawable.image1);
-            image.setImageResource(R.drawable.i1);
+            image2.setImageResource(R.drawable.i1);
         }
     }
 }
